@@ -1,0 +1,43 @@
+#container {
+  text-align: center;
+  position: absolute;
+  left: 16px;  /* Cambiado a 16px para dar margen en pantallas móviles */
+  right: 16px; /* Cambiado a 16px para evitar que el texto toque los bordes */
+  top: 50%;
+  transform: translateY(-50%);
+  
+  /* Un fondo sutil con bordes redondeados tipo tarjeta */
+  background: var(--ion-color-light); 
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+#container strong {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  /* Usa el color de texto principal del tema de Ionic (se adapta a modo oscuro) */
+  color: var(--ion-text-color); 
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 24px;
+  /* Un gris intermedio elegante proveído por el tema de Ionic */
+  color: var(--ion-color-medium); 
+  margin: 12px 0 24px 0; /* Espaciado equilibrado */
+}
+
+#container a {
+  text-decoration: none;
+  font-weight: 600;
+  /* Usa el color primario de tu app (azul por defecto, o el que configures) */
+  color: var(--ion-color-primary); 
+  
+  /* Efecto interactivo al pasar el mouse (en web) */
+  &:hover {
+    text-decoration: underline;
+    color: var(--ion-color-primary-shade);
+  }
+}
